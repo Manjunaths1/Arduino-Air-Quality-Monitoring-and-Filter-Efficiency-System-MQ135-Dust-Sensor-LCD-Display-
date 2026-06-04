@@ -1,0 +1,2 @@
+# Arduino-Air-Quality-Monitoring-and-Filter-Efficiency-System-MQ135-Dust-Sensor-LCD-Display-
+This project is an Arduino-based Air Quality Monitoring and Air Filter Efficiency System that measures air pollution before and after filtration.  It uses MQ135 gas sensors and dust sensors to detect air quality at both inlet and outlet stages. The system calculates filter efficiency in real time and displays all readings on LCD display
